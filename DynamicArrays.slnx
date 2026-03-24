@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Assignment/Assignment.vcxproj" Id="b9e619b1-551d-4478-8887-753f26fafbd1" />
+  <Project Path="CipherInCPP/CipherInCPP.vcxproj" Id="5d8e34b3-c004-4861-a391-3dde5269eb44" />
+  <Project Path="Lecture/Lecture.vcxproj" Id="329fbca8-7da6-4053-9e5e-50b7a3a285ba" />
+</Solution>
